@@ -1,0 +1,16 @@
+# Backend
+reconciliation-platform/target/
+reconciliation-platform/data/
+reconciliation-platform/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# Frontend
+reconciliation-ui/node_modules/
+reconciliation-ui/dist/
+reconciliation-ui/.env
+
+# OS
+.DS_Store
+Thumbs.db
